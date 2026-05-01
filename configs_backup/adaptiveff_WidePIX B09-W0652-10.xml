@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xml>
+    <Settings>
+        <Interpolation>0</Interpolation>
+        <Search>0</Search>
+        <LogFile></LogFile>
+        <LogQualityValuesFile></LogQualityValuesFile>
+        <DumpCompensationImages>false</DumpCompensationImages>
+        <PPEnabled>true</PPEnabled>
+        <PPBadPixelsDetectorMultiplicator>3</PPBadPixelsDetectorMultiplicator>
+        <BadPixelsCustomMaskFile></BadPixelsCustomMaskFile>
+        <PPMedianMin>0.05</PPMedianMin>
+        <PPMedianMax>0.95</PPMedianMax>
+        <CustomMaskFile></CustomMaskFile>
+        <QfBorderMaskSize>2</QfBorderMaskSize>
+        <QfTileSize>16</QfTileSize>
+        <QfTileThreshold>80</QfTileThreshold>
+        <Kernel>0,-1,0,-1,5,-1,0,-1,0</Kernel>
+    </Settings>
+</xml>

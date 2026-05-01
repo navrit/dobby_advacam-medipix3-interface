@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "C:\ACQUISITION\gitlab\advacam-medipix3-interface/advacam_interface.py", line 234, in __init__
+    self.init_pypixet()
+  File "C:\ACQUISITION\gitlab\advacam-medipix3-interface/advacam_interface.py", line 296, in init_pypixet
+    "Cannot find any devices\n 1. The detector is powered off\n 2. PIXet could be open\n 3. Another program is connected to the detector"
+ConnectionError: Cannot find any devices
+ 1. The detector is powered off
+ 2. PIXet could be open
+ 3. Another program is connected to the detector

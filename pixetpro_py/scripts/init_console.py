@@ -1,0 +1,1 @@
+print("Console is inited")
